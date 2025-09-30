@@ -24,19 +24,20 @@ int main(){
 
     } while (n != random); 
     
-    
+     printf("yayy, you guessed it right!\n");
+    printf("you failed %d times!!", count);
+    return 0;
          
         
     
         
         
      
-    printf("yayy, you guessed it right!\n");
-    printf("you sucked %d times!!", count);
-    return 0;
+   
     
     
 
 
     
 }
+
